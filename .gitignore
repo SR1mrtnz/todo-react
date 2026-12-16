@@ -1,0 +1,18 @@
+# Dipendenze di npm: non si caricano su Git
+node_modules
+
+# Cartella di build
+dist
+dist-ssr
+*.local
+
+# Log
+logs
+*.log
+npm-debug.log*
+
+# File di sistema e editor
+.idea
+.DS_Store
+*.suo
+*.sw?
